@@ -12,12 +12,6 @@
 - [What is the importance of eigenvalues/eigenvectors?](https://math.stackexchange.com/questions/23312/what-is-the-importance-of-eigenvalues-eigenvectors)
 - [What exactly are eigen-things?](https://math.stackexchange.com/questions/300145/what-exactly-are-eigen-things)
 
-***
-
-- [What are imaginary numbers?](https://math.stackexchange.com/questions/199676/what-are-imaginary-numbers)
-- [Do complex numbers really exist?](https://math.stackexchange.com/questions/154/do-complex-numbers-really-exist)
-
-***
 ### Trigonometry
 
 - [Why do we need so many trigonometric definitions?](https://math.stackexchange.com/questions/2713500/why-do-we-need-so-many-trigonometric-definitions)
@@ -29,7 +23,9 @@
 - [Is there a way to get trig functions without a calculator?](https://math.stackexchange.com/questions/501660/is-there-a-way-to-get-trig-functions-without-a-calculator)
 
 ***
-
+- [What are imaginary numbers?](https://math.stackexchange.com/questions/199676/what-are-imaginary-numbers)
+- [Do complex numbers really exist?](https://math.stackexchange.com/questions/154/do-complex-numbers-really-exist)
 - [What is the theme of analysis?](https://math.stackexchange.com/questions/3257398/what-is-the-theme-of-analysis)
 - [Is it possible to plot a graph of any shape?](https://math.stackexchange.com/questions/1428871/is-it-possible-to-plot-a-graph-of-any-shape)
 - [Fun but serious mathematics books to gift advanced undergraduates.](https://math.stackexchange.com/questions/264371/fun-but-serious-mathematics-books-to-gift-advanced-undergraduates)
+- [Mathematicians who were late learners?-list [closed]](https://mathoverflow.net/questions/3591/mathematicians-who-were-late-learners-list)
