@@ -6,11 +6,20 @@
 
 - [Why study linear algebra?](https://math.stackexchange.com/questions/256682/why-study-linear-algebra)
 - [Where to start learning Linear Algebra? [closed]](https://math.stackexchange.com/questions/4335/where-to-start-learning-linear-algebra)
+- [How did mathematicians decide on the axioms of linear algebra](https://math.stackexchange.com/questions/1539629/how-did-mathematicians-decide-on-the-axioms-of-linear-algebra)
 - [What's an intuitive way to think about the determinant?](https://math.stackexchange.com/questions/668/whats-an-intuitive-way-to-think-about-the-determinant)
 - [Why, historically, do we multiply matrices as we do?](https://math.stackexchange.com/questions/271927/why-historically-do-we-multiply-matrices-as-we-do)
 - [What is the logic/rationale behind the vector cross product?](https://math.stackexchange.com/questions/1395970/what-is-the-logic-rationale-behind-the-vector-cross-product)
 - [What is the importance of eigenvalues/eigenvectors?](https://math.stackexchange.com/questions/23312/what-is-the-importance-of-eigenvalues-eigenvectors)
 - [What exactly are eigen-things?](https://math.stackexchange.com/questions/300145/what-exactly-are-eigen-things)
+- [How to intuitively understand eigenvalue and eigenvector?](https://math.stackexchange.com/questions/243533/how-to-intuitively-understand-eigenvalue-and-eigenvector)
+- [What is the geometric interpretation of the transpose?](https://math.stackexchange.com/questions/37398/what-is-the-geometric-interpretation-of-the-transpose)
+- [Intuitively, what is the difference between Eigendecomposition and Singular Value Decomposition?](https://math.stackexchange.com/questions/320220/intuitively-what-is-the-difference-between-eigendecomposition-and-singular-valu)
+- [What are the Differences Between a Matrix and a Tensor?](https://math.stackexchange.com/questions/412423/what-are-the-differences-between-a-matrix-and-a-tensor)
+- [What does it mean to have a determinant equal to zero?](https://math.stackexchange.com/questions/355644/what-does-it-mean-to-have-a-determinant-equal-to-zero)
+- [Mathematicians' Tensors vs. Physicists' Tensors](https://math.stackexchange.com/questions/2624411/mathematicians-tensors-vs-physicists-tensors)
+- [Importance of matrix rank](https://math.stackexchange.com/questions/21100/importance-of-matrix-rank)
+- [A simple explanation of eigenvectors and eigenvalues with 'big picture' ideas of why on earth they matter](https://math.stackexchange.com/questions/36815/a-simple-explanation-of-eigenvectors-and-eigenvalues-with-big-picture-ideas-of)
 
 ### Trigonometry
 
@@ -33,3 +42,7 @@
 - [Is it possible to plot a graph of any shape?](https://math.stackexchange.com/questions/1428871/is-it-possible-to-plot-a-graph-of-any-shape)
 - [Fun but serious mathematics books to gift advanced undergraduates.](https://math.stackexchange.com/questions/264371/fun-but-serious-mathematics-books-to-gift-advanced-undergraduates)
 - [Mathematicians who were late learners?-list [closed]](https://mathoverflow.net/questions/3591/mathematicians-who-were-late-learners-list)
+- [Getting better at proofs](https://math.stackexchange.com/questions/7743/getting-better-at-proofs)
+- [Matrix multiplication: interpreting and understanding the process](https://math.stackexchange.com/questions/24456/matrix-multiplication-interpreting-and-understanding-the-process)
+- [What's so special about standard deviation?](https://math.stackexchange.com/questions/3071367/whats-so-special-about-standard-deviation)
+- [Functions that are their own inverse.](https://math.stackexchange.com/questions/1356095/functions-that-are-their-own-inverse)
