@@ -1,8 +1,20 @@
 ### Linear Equations
 
+- [Algebra: What allows us to do the same thing to both sides of an equation?](https://math.stackexchange.com/questions/805937/algebra-what-allows-us-to-do-the-same-thing-to-both-sides-of-an-equation)
+
 ### Linear Algebra
 
 - [Why study linear algebra?](https://math.stackexchange.com/questions/256682/why-study-linear-algebra)
 - [Where to start learning Linear Algebra? [closed]](https://math.stackexchange.com/questions/4335/where-to-start-learning-linear-algebra)
 - [What's an intuitive way to think about the determinant?](https://math.stackexchange.com/questions/668/whats-an-intuitive-way-to-think-about-the-determinant)
 - [Why, historically, do we multiply matrices as we do?](https://math.stackexchange.com/questions/271927/why-historically-do-we-multiply-matrices-as-we-do)
+
+***
+
+- [What is the logic/rationale behind the vector cross product?](https://math.stackexchange.com/questions/1395970/what-is-the-logic-rationale-behind-the-vector-cross-product)
+- [What is the importance of eigenvalues/eigenvectors?](https://math.stackexchange.com/questions/23312/what-is-the-importance-of-eigenvalues-eigenvectors)
+- [What exactly are eigen-things?](https://math.stackexchange.com/questions/300145/what-exactly-are-eigen-things)
+
+***
+- [What are imaginary numbers?](https://math.stackexchange.com/questions/199676/what-are-imaginary-numbers)
+- [Do complex numbers really exist?](https://math.stackexchange.com/questions/154/do-complex-numbers-really-exist)
