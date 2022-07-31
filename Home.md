@@ -17,10 +17,14 @@
 - [Why do we need so many trigonometric definitions?](https://math.stackexchange.com/questions/2713500/why-do-we-need-so-many-trigonometric-definitions)
 - [Is Pythagoras the only relation to hold between cos and sin ?](https://math.stackexchange.com/questions/937517/is-pythagoras-the-only-relation-to-hold-between-cos-and-sin)
 - [Why sin and cos don't mean anything](https://youtu.be/AzVL432lEWA)
+- [Why do both sine and cosine exist?](https://math.stackexchange.com/questions/1416053/why-do-both-sine-and-cosine-exist)
 - [Tattoos on Math (3Blue1Brown)](https://www.youtube.com/watch?v=IxNb1WG_Ido)
 - [Are there theoretical applications of trigonometry?](https://math.stackexchange.com/questions/1767490/are-there-theoretical-applications-of-trigonometry)
 - [Easy way of memorizing values of sine, cosine, and tangent](https://math.stackexchange.com/questions/1553990/easy-way-of-memorizing-values-of-sine-cosine-and-tangent)
 - [Is there a way to get trig functions without a calculator?](https://math.stackexchange.com/questions/501660/is-there-a-way-to-get-trig-functions-without-a-calculator)
+- [How can I understand and prove the "sum and difference formulas" in trigonometry?](https://math.stackexchange.com/questions/1292/how-can-i-understand-and-prove-the-sum-and-difference-formulas-in-trigonometry)
+- [Do "Parabolic Trigonometric Functions" exist?](https://math.stackexchange.com/questions/134906/do-parabolic-trigonometric-functions-exist)
+
 
 ***
 - [What are imaginary numbers?](https://math.stackexchange.com/questions/199676/what-are-imaginary-numbers)
