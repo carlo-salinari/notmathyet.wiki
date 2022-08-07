@@ -27,6 +27,8 @@
 - [Importance of matrix rank](https://math.stackexchange.com/questions/21100/importance-of-matrix-rank)
 - [A simple explanation of eigenvectors and eigenvalues with 'big picture' ideas of why on earth they matter](https://math.stackexchange.com/questions/36815/a-simple-explanation-of-eigenvectors-and-eigenvalues-with-big-picture-ideas-of)
 - [Rotation Matrix of rotation around a point other than the origin](https://math.stackexchange.com/questions/2093314/rotation-matrix-of-rotation-around-a-point-other-than-the-origin/2093322#2093322)
+- [Generalized rotation matrix in N dimensional space around N-2 unit vector](https://math.stackexchange.com/questions/197772/generalized-rotation-matrix-in-n-dimensional-space-around-n-2-unit-vector?rq=1)
+- [Rotations in Higher Dimensions](https://analyticphysics.com/Higher%20Dimensions/Rotations%20in%20Higher%20Dimensions.htm)
 
 ### Trigonometry
 
