@@ -49,3 +49,4 @@
 - [Entering math through the side door [duplicate]](https://math.stackexchange.com/questions/1397038/entering-math-through-the-side-door/1397051)
 - [How to Self-Study Mathematical Methods?](https://math.stackexchange.com/questions/1185956/how-to-self-study-mathematical-methods)
 - [Theoretical CS and Math - self-study recommendations](https://cs.stackexchange.com/questions/7334/theoretical-cs-and-math-self-study-recommendations)
+- [What Books Should Everyone Read?](https://cstheory.stackexchange.com/questions/3253/what-books-should-everyone-read)
