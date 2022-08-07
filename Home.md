@@ -26,6 +26,7 @@
 - [Mathematicians' Tensors vs. Physicists' Tensors](https://math.stackexchange.com/questions/2624411/mathematicians-tensors-vs-physicists-tensors)
 - [Importance of matrix rank](https://math.stackexchange.com/questions/21100/importance-of-matrix-rank)
 - [A simple explanation of eigenvectors and eigenvalues with 'big picture' ideas of why on earth they matter](https://math.stackexchange.com/questions/36815/a-simple-explanation-of-eigenvectors-and-eigenvalues-with-big-picture-ideas-of)
+- [Rotation Matrix of rotation around a point other than the origin](https://math.stackexchange.com/questions/2093314/rotation-matrix-of-rotation-around-a-point-other-than-the-origin/2093322#2093322)
 
 ### Trigonometry
 
