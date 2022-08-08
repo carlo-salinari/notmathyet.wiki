@@ -14,3 +14,4 @@
 * [Flattening the Earth](https://press.uchicago.edu/ucp/books/book/chicago/F/bo3632853.html)
 * [Wind Map](https://medium.com/vis-gl/wind-map-a58575f87fe3)
 * [Polyhedral Projections Improve the Accurately of Mapping the Earth on a 2D Surface](https://lynceans.org/tag/cahill-keyes-world-map/)
+* [Myriahedral Map Projections](https://googlemapsmania.blogspot.com/2020/05/myriahedral-map-projections.html) (MapMania)
