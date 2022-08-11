@@ -15,10 +15,10 @@
 
 5. [side note: are "unknown", "variable" and "parameter" synonyms?]
 
-### Trivial case: 1 equation, 1 unknown
+### Trivial example: 1 equation, 1 unknown
 
-### Simple case: 2 equations, 2 unknowns
+### Simple example: 2 equations, 2 unknowns
 
-### Less simple case: 3 equations, 3 unknowns
+### Less simple example: 3 equations, 3 unknowns
 
 
