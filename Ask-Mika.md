@@ -20,7 +20,6 @@
     * the number of rewriting steps is kept low (possibly optimal?)
     * the rewriting process converges towards defining an explicit solution set (or establishes that there are none)
     * very little insight is gathered about what's going on (numerical scum!)
-   
 
 ### Trivial example: 1 equation, 1 unknown
 
@@ -28,4 +27,4 @@
 
 ### Less simple example: 3 equations, 3 unknowns
 
-
+[Switch, Multiply, Add](https://math.stackexchange.com/questions/36010/gauss-elimination-with-constraints)
