@@ -1,6 +1,9 @@
 ## Meta banana:banana: problem
 
+> Gaussian elimination is a polynomial algorithm for the language consisting of all linear relations [Dechter p. 307]
+
 > The principle of symbolic algorithms is to combine and then to simplify the constraints
+
 
 ## Observations
 
