@@ -17,7 +17,7 @@
 5. the Gaussian elimination is a clever algorithm guaranteeing that:
 
     * the number of rewriting steps is kept low (possibly optimal? I dunno)
-    * the rewriting process converges towards defining a solution set (or establishes that there are none)
+    * the rewriting process converges towards defining an explicit solution set (or establishes that there are none)
     * very little insight is gathered about what's going on (numerical scum!)
    
 
