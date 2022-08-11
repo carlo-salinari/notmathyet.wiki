@@ -1,4 +1,4 @@
-## Meta banana :banana: problem
+## Meta banana:banana: problem
 
 > The principle of symbolic algorithms is to combine and then to simplify the constraints
 
