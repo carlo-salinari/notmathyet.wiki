@@ -9,7 +9,7 @@
 
     * $x_1$ is in $\\{-2, 3\\}$
 
-    but, rather, implicitly (Intensional Constraints?):
+    but, rather, implicitly (Intensional Constraints embedded in the equations):
 
     * explore a forest of rewrites until you find a "better" equation
     * squeeze out all the inferences in order to progressively reduce the domain of the unknowns
