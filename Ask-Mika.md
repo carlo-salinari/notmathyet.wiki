@@ -18,7 +18,7 @@
 
     * the number of rewriting steps is kept low (possibly optimal? I dunno)
     * the rewriting process converges to a solution (or establishes that there are none)
-    * very little insight about what's going on (numerical scum!)
+    * very little insight is gathered about what's going on (numerical scum!)
    
 
 ### Trivial example: 1 equation, 1 unknown
