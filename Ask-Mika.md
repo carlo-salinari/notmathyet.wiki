@@ -1,4 +1,4 @@
-# Meta banana problem :banana:
+# Meta banana :banana: problem
 
 ## Observations
 
