@@ -5,11 +5,11 @@
 1. a system of linear equations is a collection of constrains that must be satisfied
 2. in particular, the collection describes a network of simultaneous constraints over the admissible values (domains) of the unknown variables
 3. the constraints come in the form of relations among the unknowns, captured by linear equations
-4. the constraints are not explicitly defined on the domain of the unknown, like:
+4. the constraints are not explicitly defined on the domain of the unknown (Extensional Constraint), like:
 
     * $x_1$ is in $\\{-2, 3\\}$
 
-    but, rather, implicitly:
+    but, rather, implicitly (Intensional Constraint?):
 
     * explore a forest of rewrites until you find a "better" equation
     * squeeze out all the inferences in order to progressively reduce the domain of the unknowns
