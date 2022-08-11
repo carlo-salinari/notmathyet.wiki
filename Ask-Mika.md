@@ -6,7 +6,7 @@
 2. the constraints come in the form of relations among the unknowns, captured by linear equations
 3. the constraints are not explicitly defined on the domain of the unknown, like:
 
-    * $x_1$ is in $\{\} -2, 3$
+    * $x_1$ is in $\\{-2, 3\\}$
 
     but, rather, implicitly:
 
