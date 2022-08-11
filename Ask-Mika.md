@@ -7,7 +7,7 @@
 1. a system of linear equations is a collection of constrains that must be satisfied
 2. in particular, the collection describes a network of simultaneous constraints over the admissible values (domains) of the unknown variables
 3. the constraints come in the form of relations among the unknowns, captured by linear equations
-4. the constraints are not explicitly defined on the domain of the unknown (_extensional constraints_), like:
+4. the constraints are not explicitly defined on the domain of the unknowns (_extensional constraints_), like:
 
     * $x_1$ is in $\\{-2, 3\\}$
 
