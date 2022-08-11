@@ -17,7 +17,7 @@
 5. [side note: are "unknown", "variable" and "parameter" synonyms?]
 6. the Gaussian elimination is a clever algorithm guaranteeing that:
 
-    * the number of rewriting steps is kept low (possibly optimal? I dunno)
+    * the number of rewriting steps is kept low (possibly optimal?)
     * the rewriting process converges towards defining an explicit solution set (or establishes that there are none)
     * very little insight is gathered about what's going on (numerical scum!)
    
