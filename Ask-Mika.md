@@ -1,4 +1,4 @@
-### Meta :banana:
+### Meta banana problem :banana:
 
 1. linear equations systems represent a network of constraints over the value of unknown variables
 2. the constraints come in the form of relations among the unknowns, captured by linear equations
