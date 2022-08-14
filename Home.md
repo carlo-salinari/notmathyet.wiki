@@ -8,6 +8,7 @@
 
 - [Algebra: What allows us to do the same thing to both sides of an equation?](https://math.stackexchange.com/questions/805937/algebra-what-allows-us-to-do-the-same-thing-to-both-sides-of-an-equation)
 - [why adding or subtracting linear equations finds their intersection point?](https://math.stackexchange.com/questions/1634411/why-adding-or-subtracting-linear-equations-finds-their-intersection-point)
+- [When can you add full equations together?](https://math.stackexchange.com/questions/8293/when-can-you-add-full-equations-together)
 
 ## Linear Algebra
 
