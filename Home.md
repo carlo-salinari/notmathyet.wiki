@@ -1,14 +1,14 @@
-### Self Study
+## Self Study
 - [Entering math through the side door [duplicate]](https://math.stackexchange.com/questions/1397038/entering-math-through-the-side-door/1397051)
 - [How to Self-Study Mathematical Methods?](https://math.stackexchange.com/questions/1185956/how-to-self-study-mathematical-methods)
 - [Theoretical CS and Math - self-study recommendations](https://cs.stackexchange.com/questions/7334/theoretical-cs-and-math-self-study-recommendations)
 - [What Books Should Everyone Read?](https://cstheory.stackexchange.com/questions/3253/what-books-should-everyone-read)
 
-### Linear Equations
+## Linear Equations
 
 - [Algebra: What allows us to do the same thing to both sides of an equation?](https://math.stackexchange.com/questions/805937/algebra-what-allows-us-to-do-the-same-thing-to-both-sides-of-an-equation)
 
-### Linear Algebra
+## Linear Algebra
 
 - [Why study linear algebra?](https://math.stackexchange.com/questions/256682/why-study-linear-algebra)
 - [Where to start learning Linear Algebra? [closed]](https://math.stackexchange.com/questions/4335/where-to-start-learning-linear-algebra)
@@ -29,8 +29,10 @@
 - [Rotation Matrix of rotation around a point other than the origin](https://math.stackexchange.com/questions/2093314/rotation-matrix-of-rotation-around-a-point-other-than-the-origin/2093322#2093322)
 - [Generalized rotation matrix in N dimensional space around N-2 unit vector](https://math.stackexchange.com/questions/197772/generalized-rotation-matrix-in-n-dimensional-space-around-n-2-unit-vector?rq=1)
 - [Rotations in Higher Dimensions](https://analyticphysics.com/Higher%20Dimensions/Rotations%20in%20Higher%20Dimensions.htm)
+### Gaussian elimination
+- [Gaussian Elimination (Algorithm Archive)](https://www.algorithm-archive.org/contents/gaussian_elimination/gaussian_elimination.html)
 
-### Trigonometry
+## Trigonometry
 
 - [Why do we need so many trigonometric definitions?](https://math.stackexchange.com/questions/2713500/why-do-we-need-so-many-trigonometric-definitions)
 - [Is Pythagoras the only relation to hold between cos and sin ?](https://math.stackexchange.com/questions/937517/is-pythagoras-the-only-relation-to-hold-between-cos-and-sin)
