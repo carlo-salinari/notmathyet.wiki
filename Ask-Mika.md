@@ -60,6 +60,10 @@ $x_1 := 5$
 computation (can we consider computation as a tangle (collection/graph) of _intentional constraints_?)  
 $2x_1 ≟ 42$
 
+or maybe we could write\
+$2x_1 ::= 42$\
+$2x_1, \overset{☯}{=}, 42$\
+
 ### Simple example: 2 equations, 2 unknowns
 
 ### Less simple example: 3 equations, 3 unknowns
