@@ -53,7 +53,7 @@ a third and fourth statement:
 assignment (extensional constraint)  
 $x_1 := 5$
 
-computation (can we consider computation as a collection of intentional constraint?)  
+computation (can we consider computation as a tangle (collection) of _intentional constraints_?)  
 $2x_1 ≟ 42$
 
 ### Simple example: 2 equations, 2 unknowns
