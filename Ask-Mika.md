@@ -4,6 +4,8 @@
 
 > The principle of symbolic algorithms is to combine and then to simplify the constraints
 
+> partial data + inference = solution [?]
+
 
 ## Observations
 
