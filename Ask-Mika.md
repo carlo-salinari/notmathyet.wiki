@@ -23,7 +23,7 @@
     * squeeze out all the inferences in order to progressively reduce the domain of the unknowns
 
 5. [side note: are "unknown", "variable" and "parameter" synonyms? not really, explain difference somewhere]
-6. the Gaussian elimination is a clever algorithm guaranteeing that:
+6. the Gaussian elimination is a clever algorithm providing the following benefits:
 
     * the number of rewriting steps is kept low (possibly optimal?)
     * the rewriting process converges towards defining a _canonical form_ of the system (we trade (delay?) insight in exchange of efficiency by refraining from creating an ad-hoc narration of the solution of the particular system under consideration)
