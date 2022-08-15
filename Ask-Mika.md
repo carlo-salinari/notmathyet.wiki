@@ -47,10 +47,10 @@ ${ 5 = 42 }$
 
 a third and fourth statement:  
   
-assignment  
+assignment (extensional constraint)
 $x_1 := 5$
 
-computation  
+computation (intentional constraint?)
 $2x_1 ≟ 42$
 
 ### Simple example: 2 equations, 2 unknowns
