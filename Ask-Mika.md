@@ -48,7 +48,10 @@ ${ 5 = 42 }$
 a third statement:  
   
 assignment  
-$x_1 = 5$
+$x_1 := 5$
+
+question
+$2x_1 \overset{?}{=} 42$
 
 ### Simple example: 2 equations, 2 unknowns
 
