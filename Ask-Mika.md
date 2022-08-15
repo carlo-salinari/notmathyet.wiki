@@ -50,7 +50,7 @@ ${ 5 = 42 }$
 
 a third and fourth statement:  
   
-assignment (extensional constraint)  
+assignment (_extensional constraint_)  
 $x_1 := 5$
 
 computation (can we consider computation as a tangle (collection) of _intentional constraints_?)  
