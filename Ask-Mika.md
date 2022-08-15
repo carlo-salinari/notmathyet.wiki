@@ -19,12 +19,12 @@
     * explore a forest of rewrites until you find a "better" equation
     * squeeze out all the inferences in order to progressively reduce the domain of the unknowns
 
-5. [side note: are "unknown", "variable" and "parameter" synonyms?]
+5. [side note: are "unknown", "variable" and "parameter" synonyms? not really, explain difference somewhere]
 6. the Gaussian elimination is a clever algorithm guaranteeing that:
 
     * the number of rewriting steps is kept low (possibly optimal?)
     * the rewriting process converges towards defining an explicit solution set (or establishes that there are none)
-    * very little insight is gathered about what's going on (numerical scum!)
+    * very little insight is gathered about what's going on (numerical scum!) [we trade efficiency for insight]
 
 ### Setting the stage:  
 0 equations, 0 unknowns  
