@@ -26,7 +26,29 @@
     * the rewriting process converges towards defining an explicit solution set (or establishes that there are none)
     * very little insight is gathered about what's going on (numerical scum!)
 
+### Setting the stage:  
+0 equations, 0 unknowns  
+we can only float in numbers with no relations between them
+
+${ 5 }$  
+${ 42 }$  
+
+1 equation, 0 unknowns  
+by introducing the binary relation `=`
+we gain two types of statement:  
+
+identity:  
+${ 5 = 5 }$
+
+contradiction:  
+${ 5 = 42 }$  
+
 ### Trivial example: 1 equation, 1 unknown
+
+a third statement:  
+  
+assignment  
+$x_1 = 5$
 
 ### Simple example: 2 equations, 2 unknowns
 
