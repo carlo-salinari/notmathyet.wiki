@@ -26,8 +26,8 @@
 6. the Gaussian elimination is a clever algorithm guaranteeing that:
 
     * the number of rewriting steps is kept low (possibly optimal?)
-    * the rewriting process converges towards defining an explicit solution set (or establishes that there are none)
-    * very little insight is gathered about what's going on (numerical scum!) [we trade insight in exchange of efficiency: we refrain from creating an ad-hoc narration of the solution of every particular system]
+    * the rewriting process converges towards defining a _canonical form_ of the system (we trade (delay?) insight in exchange of efficiency by refraining from creating an ad-hoc narration of the solution of the particular system under consideration)
+    * the _canonical form_ gives us explicit information about the solutions of the system
 
 ### Setting the stage:  
 0 equations, 0 unknowns  
