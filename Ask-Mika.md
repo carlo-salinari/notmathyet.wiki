@@ -67,6 +67,8 @@ $2x_1 \stackrel{?}{is} 42$\
 $2x_1 {is_?} 42$\
 $2x_1 is 42$
 
+`2x is? 42` might imply that we are relying on side effects! Not a pure function.
+
 ### Simple example: 2 equations, 2 unknowns
 
 ### Less simple example: 3 equations, 3 unknowns
