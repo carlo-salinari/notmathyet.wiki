@@ -27,7 +27,7 @@
 
     * the number of rewriting steps is kept low (possibly optimal?)
     * the rewriting process converges towards defining a _canonical form_ of the system (we trade (delay?) insight in exchange of efficiency by refraining from creating an ad-hoc narration of the solution of the particular system under consideration)
-    * the _canonical form_ gives us explicit information about the solutions of the system
+    * the _canonical form_ then gives us explicit information about the solutions of the system
 
 ### Setting the stage:  
 0 equations, 0 unknowns  
