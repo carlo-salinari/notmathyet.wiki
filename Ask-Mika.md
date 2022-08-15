@@ -45,7 +45,7 @@ ${ 5 = 42 }$
 
 ### Trivial example: 1 equation, 1 unknown
 
-a third statement:  
+a third and fourth statement:  
   
 assignment  
 $x_1 := 5$
