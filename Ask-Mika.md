@@ -24,7 +24,7 @@
 
     * the number of rewriting steps is kept low (possibly optimal?)
     * the rewriting process converges towards defining an explicit solution set (or establishes that there are none)
-    * very little insight is gathered about what's going on (numerical scum!) [we trade efficiency for insight]
+    * very little insight is gathered about what's going on (numerical scum!) [we trade insight in exchange of efficiency]
 
 ### Setting the stage:  
 0 equations, 0 unknowns  
