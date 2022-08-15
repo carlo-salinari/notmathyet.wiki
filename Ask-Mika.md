@@ -9,7 +9,7 @@
 
 1. a system of linear equations is a collection of constrains that must be satisfied
 
-    * (actually, since equations typically express collections of constrains, a system can be thought as a collection of collections of constraints)
+    * (actually, since equations typically express collections of constrains, a system can be thought as a collection of sub-collections of constraints)
 
 2. in particular, the collection describes a network of simultaneous constraints over the admissible values (domains) of the unknown variables
 3. the constraints come in the form of relations among the unknowns, captured by linear equations
