@@ -62,7 +62,10 @@ $2x_1 ≟ 42$
 
 or maybe we could write\
 $2x_1 ::= 42$\
-$2x_1 \stackrel{☯}{=}42$
+$2x_1 \stackrel{☯}{=}42$\
+$2x_1 \stackrel{?}{is} 42$\
+$2x_1 {is_?} 42$\
+$2x_1 is 42$
 
 ### Simple example: 2 equations, 2 unknowns
 
