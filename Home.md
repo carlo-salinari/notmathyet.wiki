@@ -31,8 +31,12 @@
 - [Rotation Matrix of rotation around a point other than the origin](https://math.stackexchange.com/questions/2093314/rotation-matrix-of-rotation-around-a-point-other-than-the-origin/2093322#2093322)
 - [Generalized rotation matrix in N dimensional space around N-2 unit vector](https://math.stackexchange.com/questions/197772/generalized-rotation-matrix-in-n-dimensional-space-around-n-2-unit-vector?rq=1)
 - [Rotations in Higher Dimensions](https://analyticphysics.com/Higher%20Dimensions/Rotations%20in%20Higher%20Dimensions.htm)
+- [Land on Vector Spaces: Practical Linear Algebra with Python | SciPy 2019 Tutorial | L Barba, T Wang](https://www.youtube.com/watch?v=4-P0gptDT40)
+
+
 ### Gaussian elimination
 - [Gaussian Elimination (Algorithm Archive)](https://www.algorithm-archive.org/contents/gaussian_elimination/gaussian_elimination.html)
+
 
 ## Trigonometry
 
