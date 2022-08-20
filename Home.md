@@ -64,3 +64,4 @@
 - [What's so special about standard deviation?](https://math.stackexchange.com/questions/3071367/whats-so-special-about-standard-deviation)
 - [Functions that are their own inverse.](https://math.stackexchange.com/questions/1356095/functions-that-are-their-own-inverse)
 
+- [What's the difference between abstraction and generalization?](https://stackoverflow.com/questions/19291776/whats-the-difference-between-abstraction-and-generalization/19464520#19464520)
