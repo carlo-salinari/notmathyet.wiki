@@ -73,4 +73,4 @@ $2x_1 is 42$
 
 ### Less simple example: 3 equations, 3 unknowns
 
-[Switch, Multiply, Add](https://math.stackexchange.com/questions/36010/gauss-elimination-with-constraints)
+[Switch, Multiply, Add](https://math.stackexchange.com/questions/36010/gauss-elimination-with-constraints) as backtracking, unification, and recursion
