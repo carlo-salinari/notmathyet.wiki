@@ -68,3 +68,5 @@
 - [What's the difference between abstraction and generalization?](https://stackoverflow.com/questions/19291776/whats-the-difference-between-abstraction-and-generalization/19464520#19464520)
 
 - [Great articles and books](http://math.stanford.edu/~vakil/greatwriting.html)
+
+- [Rigorous and Precise Thinking](https://think37.wordpress.com/)
