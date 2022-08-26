@@ -66,3 +66,5 @@
 - [Functions that are their own inverse.](https://math.stackexchange.com/questions/1356095/functions-that-are-their-own-inverse)
 
 - [What's the difference between abstraction and generalization?](https://stackoverflow.com/questions/19291776/whats-the-difference-between-abstraction-and-generalization/19464520#19464520)
+
+- [Great articles and books](http://math.stanford.edu/~vakil/greatwriting.html)
