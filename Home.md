@@ -70,3 +70,7 @@
 - [Great articles and books](http://math.stanford.edu/~vakil/greatwriting.html)
 
 - [Rigorous and Precise Thinking](https://think37.wordpress.com/)
+
+## Causal Inference
+- [Introduction to Causal Inference](https://www.bradyneal.com/causal-inference-course)
+- [Do-calculus adventures!](https://www.andrewheiss.com/blog/2021/09/07/do-calculus-backdoors/https://www.andrewheiss.com/blog/2021/09/07/do-calculus-backdoors/)
