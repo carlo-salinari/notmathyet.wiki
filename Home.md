@@ -74,3 +74,5 @@
 ## Causal Inference
 - [Introduction to Causal Inference](https://www.bradyneal.com/causal-inference-course)
 - [Do-calculus adventures!](https://www.andrewheiss.com/blog/2021/09/07/do-calculus-backdoors/https://www.andrewheiss.com/blog/2021/09/07/do-calculus-backdoors/)
+
+[Polya explains the problem solving technique](https://youtu.be/h0gbw-Ur_do)
