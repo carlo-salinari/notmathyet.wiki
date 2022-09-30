@@ -38,6 +38,8 @@
 ### Gaussian elimination
 - [Gaussian Elimination (Algorithm Archive)](https://www.algorithm-archive.org/contents/gaussian_elimination/gaussian_elimination.html)
 
+### Transformations
+- [Find the standard matrix for a linear transformation](https://math.stackexchange.com/questions/313798/find-the-standard-matrix-for-a-linear-transformation)
 
 ## Trigonometry
 
