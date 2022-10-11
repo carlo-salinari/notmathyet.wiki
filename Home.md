@@ -38,6 +38,9 @@
 ### Gaussian elimination
 - [Gaussian Elimination (Algorithm Archive)](https://www.algorithm-archive.org/contents/gaussian_elimination/gaussian_elimination.html)
 
+### Rank, Column/Row Space
+- [Looking for an intuitive explanation why the row rank is equal to the column rank for a matrix](https://math.stackexchange.com/questions/332908/looking-for-an-intuitive-explanation-why-the-row-rank-is-equal-to-the-column-ran)
+
 ### Transformations
 - [Find the standard matrix for a linear transformation](https://math.stackexchange.com/questions/313798/find-the-standard-matrix-for-a-linear-transformation)
 
