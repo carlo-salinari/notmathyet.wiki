@@ -51,6 +51,7 @@
 
 ### Determinants
 - [What's an intuitive way to think about the determinant?](https://math.stackexchange.com/questions/668/whats-an-intuitive-way-to-think-about-the-determinant)
+- [Please explain definition of determinant using permutations?](https://math.stackexchange.com/questions/1093263/please-explain-definition-of-determinant-using-permutations)
 
 ## Tensors
 - [What are the Differences Between a Matrix and a Tensor?](https://math.stackexchange.com/questions/412423/what-are-the-differences-between-a-matrix-and-a-tensor)
