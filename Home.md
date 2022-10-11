@@ -49,6 +49,9 @@
 - [Find the standard matrix for a linear transformation](https://math.stackexchange.com/questions/313798/find-the-standard-matrix-for-a-linear-transformation)
 - [Is a linear transformation onto or one-to-one?](https://math.stackexchange.com/questions/26371/is-a-linear-transformation-onto-or-one-to-one)
 
+### Determinants
+- [What's an intuitive way to think about the determinant?](https://math.stackexchange.com/questions/668/whats-an-intuitive-way-to-think-about-the-determinant)
+
 ## Tensors
 - [What are the Differences Between a Matrix and a Tensor?](https://math.stackexchange.com/questions/412423/what-are-the-differences-between-a-matrix-and-a-tensor)
 
