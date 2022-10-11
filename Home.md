@@ -42,6 +42,7 @@
 - [Looking for an intuitive explanation why the row rank is equal to the column rank for a matrix](https://math.stackexchange.com/questions/332908/looking-for-an-intuitive-explanation-why-the-row-rank-is-equal-to-the-column-ran)
 - [Physical meaning of the null space of a matrix](https://math.stackexchange.com/questions/21131/physical-meaning-of-the-null-space-of-a-matrix)
 - [Importance of matrix rank](https://math.stackexchange.com/questions/21100/importance-of-matrix-rank)
+- [Why null space and column space?](https://math.stackexchange.com/questions/987146/why-null-space-and-column-space)
 
 ### Transformations
 - [Find the standard matrix for a linear transformation](https://math.stackexchange.com/questions/313798/find-the-standard-matrix-for-a-linear-transformation)
