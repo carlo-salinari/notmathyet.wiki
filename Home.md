@@ -37,6 +37,8 @@
 
 ### Gaussian elimination
 - [Gaussian Elimination (Algorithm Archive)](https://www.algorithm-archive.org/contents/gaussian_elimination/gaussian_elimination.html)
+- [Algebra 48 - A Geometrical View of the Elimination Method](https://www.youtube.com/watch?v=cB2t5VIVHZI&list=PL20023FA07684B937&index=49)
+- [Algebra 56 - A Geometrical View of Gauss-Jordan Elimination](https://www.youtube.com/watch?v=bnC848ie16Q)
 
 ### Rank, Column/Row Space
 - [Looking for an intuitive explanation why the row rank is equal to the column rank for a matrix](https://math.stackexchange.com/questions/332908/looking-for-an-intuitive-explanation-why-the-row-rank-is-equal-to-the-column-ran)
