@@ -56,6 +56,9 @@
 - [What's an intuitive way to think about the determinant?](https://math.stackexchange.com/questions/668/whats-an-intuitive-way-to-think-about-the-determinant)
 - [Please explain definition of determinant using permutations?](https://math.stackexchange.com/questions/1093263/please-explain-definition-of-determinant-using-permutations)
 
+### Eigenstuff
+- [Do eigenvalues depend on the choice of basis?](https://math.stackexchange.com/questions/2795340/do-eigenvalues-depend-on-the-choice-of-basis/2795341#2795341)
+
 ## Tensors
 - [What are the Differences Between a Matrix and a Tensor?](https://math.stackexchange.com/questions/412423/what-are-the-differences-between-a-matrix-and-a-tensor)
 
