@@ -100,3 +100,7 @@
 
 - [Polya explains the problem solving technique](https://youtu.be/h0gbw-Ur_do)
 - [[Book review] Gödel, Escher, Bach: an in-depth explainer](https://www.alignmentforum.org/posts/wwNnzaPnB5a48K86N/book-review-goedel-escher-bach-an-in-depth-explainer)
+
+## Logic
+
+- [Why should we care about syntactic proofs if we can show semantically that statements are true?](https://math.stackexchange.com/questions/3318422/why-should-we-care-about-syntactic-proofs-if-we-can-show-semantically-that-state/3318545#3318545)
